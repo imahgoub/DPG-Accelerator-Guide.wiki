@@ -1,0 +1,5 @@
+Starting with the national agenda for digital transformation, your government agency could decide to focus its DPG Accelerator on specific sector(s) of DPGs that could play a major role in strengthening public services such as remote learning content and systems, financial inclusion, employment or digital health applications. The leading government agency could then help guide the acceleration program’s scope and technical assistance strategy to ensure that graduating DPGs meet the local needs and global standards for scalability. Additionally, there may be one or more acceleration or funding opportunities for innovations in the same sectors that could be helpful to align with for synchronized investment and support. 
+
+<< Jordan as an example>>    
+
+<<Template 1 - The DPG Accelerator scope >> 
