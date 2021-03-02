@@ -1,5 +1,5 @@
 Welcome to the DPG-Accelerator-Guide wiki!
-Why accelerate Digital Public Goods? 
+**Why accelerate Digital Public Goods? **
 
 Similarly to how open source software enabled the digital transformation of the private sector (“Nearly all software today relies on free, public code, written and maintained by communities of developers and other talent. This code can be used by anyone—from companies to individuals—to write their own software. Shared, public code makes up the digital infrastructure of our society today.”), Digital Public Goods could play a major role in countries’ digital transformation. However, the humanitarian and the public sectors are yet to overcome some challenges before they could unlock the full potential of scalable and sustainable open source software, data and content (i.e. DPGs). Here are some of these challenges: 
 
