@@ -1,0 +1,12 @@
+Welcome to the DPG-Accelerator-Guide wiki!
+Why accelerate Digital Public Goods? 
+
+Similarly to how open source software enabled the digital transformation of the private sector (“Nearly all software today relies on free, public code, written and maintained by communities of developers and other talent. This code can be used by anyone—from companies to individuals—to write their own software. Shared, public code makes up the digital infrastructure of our society today.”), Digital Public Goods could play a major role in countries’ digital transformation. However, the humanitarian and the public sectors are yet to overcome some challenges before they could unlock the full potential of scalable and sustainable open source software, data and content (i.e. DPGs). Here are some of these challenges: 
+
+Capacity – government and development agencies are currently developing internal capacity to navigate and adapt existing DPGs, create and maintain new ones. The Digital Public Goods Alliance works with Pathfinder countries on piloting nationwide use of DPGs in different sectors to further strengthen local capacities for consuming and producing DPGs 
+
+Discoverability – partly due to lack of internal capacity and also due to the need for an enhanced supply of DPGs, it’s not easy today for a government agency today to review and select DPGs. The www.digitalpublicgoods.net platform works with UN Agencies, development organizations and the open source communities on establishing a baseline for DPGs review and selection by Communities of Practice and presenting a library of vetted solutions that could be considered for implementation by member states, partners and donors leading to greater discoverability for DPGs 
+
+Usability/Procurement – open source software, data and content sometimes don’t meet the audit and procurement requirements of Government agencies, UN and development organizations, which limits their usability. The Digital Public Goods Alliance, through the Communities of Practice and Pathfinder Country support works to both enhance the usability of DPGs and better understand the policy environment to enable their use 
+
+By establishing a pipeline of quality DPGs that could be used locally to accelerate national digital transformation and added to the www.digitalpublicgoods.net platform, Pathfinder Countries help enhance the local capacity to create and use DPGs, as well as the discoverability and adoptability of DPGs themselves. 
